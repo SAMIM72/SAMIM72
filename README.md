@@ -16,9 +16,26 @@
 
 
 
-<h1 align="center">💀 Hi, I'm Samim Afsarul Ansary 💀</h1>
 
-<h3 align="center">Cyber Security Enthusiast and full stock devlopar | AI Learner | Future Ethical Hacker</h3>
+<h1 align="center">
+  <span style="color:#7DD3FC;">✨ Hi, I'm Samim Afsarul Ansary ✨</span>
+</h1>
+
+<h3 align="center">
+  <span style="color:#A5B4FC;">
+    Cybersecurity Enthusiast
+  </span>
+  <span style="color:#F0ABFC;">
+    | Full Stack Developer
+  </span>
+  <span style="color:#86EFAC;">
+    | AI Learner
+  </span>
+  <span style="color:#FDE68A;">
+    | Future Ethical Hacker
+  </span>
+</h3>
+
 
 <img width="1280" height="620" alt="WhatsApp Image 2026-11-17 at 18 47 43" src="https://github.com/user-attachments/assets/1b4b6fc0-4fb8-43a7-bcd6-b02c8303c18d" />
 
